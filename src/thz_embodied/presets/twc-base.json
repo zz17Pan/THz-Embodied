@@ -1,0 +1,467 @@
+{
+  "schema": "thz-embodied-config-v2",
+  "name": "twc-journal",
+  "backend": "analytic",
+  "seed": 20260928,
+  "parent_id": "auto",
+  "array": {
+    "bs_shape": [
+      2,
+      4
+    ],
+    "tx_shape": [
+      8,
+      8
+    ],
+    "rx_shape": [
+      4,
+      4
+    ],
+    "bs_center_m": [
+      0,
+      0,
+      2
+    ],
+    "bs_spacing_lambda": [
+      128,
+      128
+    ],
+    "element_spacing_lambda": [
+      0.5,
+      0.5
+    ]
+  },
+  "world": {
+    "root_start_m": [
+      0.0,
+      3.25,
+      0.0
+    ],
+    "route_length_m": 1.25,
+    "speed_mps": 0.45,
+    "turn_rate_radps": 0.5,
+    "lift_height_m": 0.4,
+    "lift_rate_mps": 0.09,
+    "robot": {
+      "schema": "thz-forklift-proxy-v2",
+      "pallet": true,
+      "cargo": true,
+      "cargo_size_m": [
+        0.54,
+        0.6,
+        0.65
+      ]
+    },
+    "rx_mount": {
+      "parent": "carriage",
+      "translation_m": [
+        0,
+        -0.32,
+        0.311749481145
+      ],
+      "rotation_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "layout": "open-aisle",
+    "route": "straight"
+  },
+  "sampling": {
+    "dt_s": 0.02,
+    "window": "complete_task"
+  },
+  "rf": {
+    "fc_hz": 300000000000,
+    "bandwidth_hz": 4000000000,
+    "tones": 512,
+    "phase_rate_radps": 0,
+    "delay_skew_s": 0
+  },
+  "probe": {
+    "power_w": 0.00017308756632466874,
+    "noise_variance": 1e-12,
+    "comb_offset": 0,
+    "plan": {
+      "rule": "unit_symbol_centered_local_xz_dft_cycle_v1",
+      "tx_indices": [
+        [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      ],
+      "rx_indices": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  "data": {
+    "streams": 1,
+    "rx_rf_chains": 2,
+    "power_w": 0.0001953125
+  },
+  "events": {
+    "period_s": [
+      0.1,
+      0.05,
+      0.15,
+      0.5,
+      0.5
+    ],
+    "noise_std": [
+      0.01,
+      0.01,
+      0.005,
+      0,
+      0
+    ],
+    "delay_s": [
+      0.03,
+      0.04,
+      0.08,
+      0.1,
+      0.15
+    ],
+    "jitter_s": [
+      0.01,
+      0.01,
+      0.02,
+      0.01,
+      0.02
+    ],
+    "dropout": 0.03
+  },
+  "channel": {
+    "model": "twc_python",
+    "mode": "los_plus_weak_nlos",
+    "max_nlos": 3,
+    "power_cap": 0.25,
+    "time_model": "geometric_los_fixed_initial_phase_independent_snapshot_nlos_v1",
+    "source": {
+      "name": "synthetic_LOS.conf",
+      "text": "PL_A = 20\nPL_B = 32.4\nNumClusters = 4\nNumSubPaths = 20\nDS_mu = -8\nDS_sigma = 0.2\nDS_lambda = 3\nKF_mu = 10\nKF_sigma = 2\nKF_lambda = 3\nSF_sigma = 1\nSF_lambda = 3\nAS_D_mu = 1\nAS_D_sigma = 0.1\nAS_D_lambda = 3\nAS_A_mu = 1\nAS_A_sigma = 0.1\nAS_A_lambda = 3\nES_D_mu = 1\nES_D_sigma = 0.1\nES_D_lambda = 3\nES_A_mu = 1\nES_A_sigma = 0.1\nES_A_lambda = 3\nXPR_mu = 10\nXPR_sigma = 1\nXPR_lambda = 3\n",
+      "sha256": "3be68e62b452834811660228ea7d296268621b75b5d839a2c2bd7da17edbb468"
+    }
+  },
+  "phase": {
+    "schema": "thz-phase-policy-v1",
+    "los_initial": "common",
+    "common_phase_rad": 0,
+    "hardware_phase_std_rad": 0
+  },
+  "storage": {
+    "channel_chunk_frames": 1
+  }
+}

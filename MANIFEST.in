@@ -1,0 +1,14 @@
+include README.md CHANGELOG.md CITATION.md LICENSE SOURCE_NOTICE.md
+include requirements-verified.txt
+recursive-include src/thz_embodied/presets *.json
+recursive-include src/thz_embodied/resources *.json *.npz
+recursive-include docs *.md
+recursive-include environments *.txt
+recursive-include validation *.py
+recursive-include tests *.py
+recursive-include examples *.py
+global-exclude *.pyc .DS_Store
+prune .work
+prune acceptance
+prune dist
+prune build

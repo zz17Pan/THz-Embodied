@@ -1,0 +1,4 @@
+# Reconcile upstream habitat-sim 0.3.3 Python metadata after Conda install.
+# The tested Conda package omits imageio-ffmpeg and permits newer Pillow.
+pillow==10.4.0
+imageio-ffmpeg==0.6.0

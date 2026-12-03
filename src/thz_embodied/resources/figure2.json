@@ -1,0 +1,59 @@
+{
+  "figure_name": "Fig2_same_trajectory_lift_moderate",
+  "candidate_id": 90011,
+  "route": "quarter-turn",
+  "layout": "pallet-stack",
+  "backend": "analytic",
+  "sampling": {
+    "dt_s": 0.02,
+    "description": "Evaluate the geometry on the complete task’s native communication-frame grid."
+  },
+  "motion_params": {
+    "root_start_m": [0.26995976158757873, 2.689711086678328, 0.0],
+    "speed_mps": 0.386416619860626,
+    "turn_rate_radps": 0.47372165991093285,
+    "lift_height_m": 0.5396701723575815,
+    "lift_rate_mps": 0.09926741214043074
+  },
+  "cargo_size_m": [0.5654339532187362, 0.6750701211270436, 0.491030118142726],
+  "plot_rules": {
+    "subarrays": 8,
+    "bs_array_snapshot_layout": "2x4, top row is subarrays 5-8, bottom row is subarrays 1-4",
+    "color_map": "viridis",
+    "color_range": [0.0, 1.0],
+    "time_heatmaps": ["(a) Pallet only", "(b) Loaded"],
+    "panel_c_title": "Spatial visibility at selected frames (BS array, x-z plane)"
+  },
+  "target_difference_intervals_s": [
+    [21.88, 25.74],
+    [27.78, 30.70]
+  ],
+  "selected_snapshot_times_s": [4.14, 15.70, 24.78, 29.16],
+  "snapshot_values": {
+    "A_4.14s": {
+      "pallet": [1.0, 0.0, 0.0, 0.0, 1.0, 0.5389982933704487, 0.5389963081565755, 0.5389943528642072],
+      "loaded": [1.0, 0.0, 0.0, 0.0, 1.0, 0.5389982933704487, 0.5389963081565755, 0.5389943528642072]
+    },
+    "B_15.70s": {
+      "pallet": [0.0, 0.750070984506085, 1.0, 1.0, 0.18750607280258846, 0.9375195916209904, 1.0, 1.0],
+      "loaded": [0.0, 0.750070984506085, 1.0, 1.0, 0.18750607280258846, 0.9375195916209904, 1.0, 1.0]
+    },
+    "C_24.78s": {
+      "pallet": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+      "loaded": [0.0, 0.0, 0.0, 0.0, 0.03123759908380281, 0.08591257434828986, 0.14059978434246354, 0.19529976701121735]
+    },
+    "D_29.16s": {
+      "pallet": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+      "loaded": [0.0, 0.0, 0.0, 0.0, 0.750016259779112, 0.7578239135354541, 0.8593464769896229, 0.9687347121716389]
+    }
+  },
+  "verification_targets": {
+    "significant_difference_fraction": 0.19802555168408828,
+    "significant_difference_definition": "max_k |eta_pallet(k,q) - eta_loaded(k,q)| >= 0.10",
+    "near_blackout_fraction_pallet": 0.0,
+    "near_blackout_fraction_loaded": 0.0,
+    "lift_phase_mean_visibility_pallet": 0.7063073968026284,
+    "lift_phase_mean_occluded_visibility_pallet": 0.37711978113306005,
+    "lift_phase_min_visibility_pallet": 0.0
+  }
+}

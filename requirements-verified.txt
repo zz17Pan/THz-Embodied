@@ -1,0 +1,8 @@
+# Linux CPython 3.9 installed-wheel runtime and scientific acceptance.
+numpy==1.26.4
+# Hardware-independent build versions used to freeze the release artifacts.
+build==1.4.4
+setuptools==82.0.1
+wheel==0.48.0
+# Regression test runner used on macOS and Linux.
+pytest==8.4.2

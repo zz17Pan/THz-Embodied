@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thz-embodied-dataset"
+version = "1.0.0"
+description = "Reproducible THz embodied geometry, observations and signal generation"
+authors = [{name = "Zhi Zeng"}]
+license = "LicenseRef-THz-Embodied"
+license-files = ["LICENSE", "CITATION.md", "SOURCE_NOTICE.md"]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+
+[project.scripts]
+thz-embodied = "thz_embodied.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+thz_embodied = ["presets/*.json", "resources/*.json", "resources/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
